@@ -1,5 +1,4 @@
 import { useState, useEffect, useCallback } from "react";
-import Lenis from "@studio-freight/lenis";
 import CustomCursor from "@/components/CustomCursor";
 import FloatingParticles from "@/components/FloatingParticles";
 import CinematicIntro from "@/components/CinematicIntro";
@@ -19,23 +18,14 @@ const Index = () => {
     setIntroComplete(true);
   }, []);
 
-  // Lenis smooth scroll
+  // Native smooth scroll CSS instead of Lenis to avoid lag
   useEffect(() => {
-    if (!introComplete) return;
-
-    const lenis = new Lenis({
-      duration: 1.8,
-      easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      smoothWheel: true,
-    });
-
-    function raf(time: number) {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
+    if (introComplete) {
+      document.documentElement.style.scrollBehavior = "smooth";
     }
-    requestAnimationFrame(raf);
-
-    return () => lenis.destroy();
+    return () => {
+      document.documentElement.style.scrollBehavior = "";
+    };
   }, [introComplete]);
 
   return (
