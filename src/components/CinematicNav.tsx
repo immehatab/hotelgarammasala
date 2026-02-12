@@ -1,5 +1,6 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import ThemeToggle from "./ThemeToggle";
 
 const navItems = [
   { label: "The Fire", chapter: 1 },
@@ -17,7 +18,6 @@ const CinematicNav = () => {
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 100);
-      // Determine active chapter based on scroll position
       const sections = document.querySelectorAll("section");
       const scrollPos = window.scrollY + window.innerHeight / 2;
       sections.forEach((section, i) => {
@@ -55,24 +55,27 @@ const CinematicNav = () => {
             GM
           </motion.a>
 
-          <button
-            onClick={() => setOpen(!open)}
-            className="flex flex-col gap-1.5 items-end group"
-            aria-label="Toggle menu"
-          >
-            <motion.span
-              animate={open ? { rotate: 45, y: 6, width: 24 } : { rotate: 0, y: 0, width: 24 }}
-              className="block h-px bg-primary/60 group-hover:bg-primary transition-colors"
-            />
-            <motion.span
-              animate={open ? { opacity: 0 } : { opacity: 1 }}
-              className="block h-px w-4 bg-primary/40"
-            />
-            <motion.span
-              animate={open ? { rotate: -45, y: -6, width: 24 } : { rotate: 0, y: 0, width: 16 }}
-              className="block h-px bg-primary/60 group-hover:bg-primary transition-colors"
-            />
-          </button>
+          <div className="flex items-center gap-5">
+            <ThemeToggle />
+            <button
+              onClick={() => setOpen(!open)}
+              className="flex flex-col gap-1.5 items-end group"
+              aria-label="Toggle menu"
+            >
+              <motion.span
+                animate={open ? { rotate: 45, y: 6, width: 24 } : { rotate: 0, y: 0, width: 24 }}
+                className="block h-px bg-primary/60 group-hover:bg-primary transition-colors"
+              />
+              <motion.span
+                animate={open ? { opacity: 0 } : { opacity: 1 }}
+                className="block h-px w-4 bg-primary/40"
+              />
+              <motion.span
+                animate={open ? { rotate: -45, y: -6, width: 24 } : { rotate: 0, y: 0, width: 16 }}
+                className="block h-px bg-primary/60 group-hover:bg-primary transition-colors"
+              />
+            </button>
+          </div>
         </div>
       </motion.div>
 
@@ -117,10 +120,10 @@ const CinematicNav = () => {
                 transition={{ delay: 0.8 }}
                 className="mt-12 flex justify-center gap-8"
               >
-                <a href="tel:+919999999999" className="font-body text-xs text-muted-foreground hover:text-primary transition-colors tracking-wider">
+                <a href="tel:+919421381614" className="font-body text-xs text-muted-foreground hover:text-primary transition-colors tracking-wider">
                   CALL
                 </a>
-                <a href="https://wa.me/919999999999" className="font-body text-xs text-muted-foreground hover:text-primary transition-colors tracking-wider">
+                <a href="https://wa.me/919421381614" className="font-body text-xs text-muted-foreground hover:text-primary transition-colors tracking-wider">
                   WHATSAPP
                 </a>
               </motion.div>
@@ -141,7 +144,7 @@ const CinematicNav = () => {
             onClick={() => scrollToChapter(i + 1)}
             className="group flex items-center gap-2 justify-end"
           >
-            <span className={`font-heading text-[8px] tracking-widest uppercase opacity-0 group-hover:opacity-100 transition-opacity text-primary/60`}>
+            <span className="font-heading text-[8px] tracking-widest uppercase opacity-0 group-hover:opacity-100 transition-opacity text-primary/60">
               {navItems[i].label}
             </span>
             <span
