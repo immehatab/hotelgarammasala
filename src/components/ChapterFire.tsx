@@ -8,7 +8,6 @@ const ChapterFire = () => {
 
   return (
     <section className="relative py-32 md:py-48" ref={ref}>
-      {/* Background image - static, not sticky */}
       <div className="absolute inset-0">
         <img
           src={tandoorFire}
@@ -55,11 +54,11 @@ const ChapterFire = () => {
             transition={{ duration: 0.6, delay: 0.4 }}
           >
             <p className="font-body text-sm md:text-base text-foreground/50 leading-relaxed">
-              On Silver Jubilee Road in Latur's Khori Galli, near the old Big Bazaar, 
-              a fire was lit that would never go out. What began as a modest kitchen with 
-              twenty chairs and a single tandoor has become the city's most talked-about 
-              dining landmark — rated 4.0 stars by nearly 2,000 guests who return, 
-              generation after generation.
+              At Malmatta 2115, Khori Galli, Silver Jubilee Road — near the old Big Bazaar 
+              in Latur — a fire was lit that would never go out. What began as a modest 
+              kitchen with a single tandoor has become the city's most legendary dining 
+              destination — rated 4.1 stars with over 11,200 deliveries served to guests 
+              who return, generation after generation.
             </p>
           </motion.div>
 
@@ -70,14 +69,13 @@ const ChapterFire = () => {
           >
             <p className="font-body text-sm md:text-base text-foreground/50 leading-relaxed">
               Garam Masala isn't just a restaurant — it's Latur's culinary identity. 
-              Ranked among the top dining destinations in a city of over a thousand eateries, 
+              From the first tandoor flame at noon to the last plate served at midnight, 
               it stands as proof that fire, patience, and an obsession with flavor 
               can transform a small-town kitchen into something legendary.
             </p>
           </motion.div>
         </div>
 
-        {/* Stats */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={isInView ? { opacity: 1 } : {}}
@@ -85,10 +83,10 @@ const ChapterFire = () => {
           className="mt-20 flex flex-wrap gap-12 md:gap-20"
         >
           {[
-            { value: "1,900+", label: "Reviews" },
-            { value: "4.0", label: "Stars" },
-            { value: "#87", label: "of 1,020" },
-            { value: "11–11", label: "AM to PM" },
+            { value: "11.2K+", label: "Deliveries" },
+            { value: "4.1", label: "Stars" },
+            { value: "₹200", label: "For Two" },
+            { value: "12:30–12", label: "PM to AM" },
           ].map((s, i) => (
             <div key={s.label}>
               <motion.p

@@ -5,23 +5,23 @@ import kitchenScene from "@/assets/kitchen-scene.jpg";
 const rituals = [
   {
     num: "01",
-    title: "The Marination",
-    desc: "Every cut of meat rests for hours in a secret blend of 23 spices, yoghurt, and time. The masala doesn't coat — it becomes the flesh.",
+    title: "The Tandoor Awakens",
+    desc: "Every day at 11 AM, the clay oven is fired. It breathes at 480°C — in those first seconds, the surface sears, juices lock, and smoke whispers flavor into every fiber.",
   },
   {
     num: "02",
-    title: "The Tandoor",
-    desc: "Our clay oven breathes at 480°C. In those first seconds, the surface sears. The juices lock. The smoke whispers flavor into every fiber.",
+    title: "The Marinade Sacrament",
+    desc: "Every cut of meat rests for 24 hours in yoghurt, ground spices, and time. The masala doesn't coat — it becomes the flesh itself.",
   },
   {
     num: "03",
-    title: "The Dum",
-    desc: "Biryani is sealed with dough. The pot becomes a universe — steam, saffron, and time conspire in darkness until the rice absorbs memory.",
+    title: "The Handi Tradition",
+    desc: "Slow-cooked curries simmer in sealed handis for hours. Steam, saffron, and patience conspire in darkness until every spice surrenders its soul.",
   },
   {
     num: "04",
-    title: "The Presentation",
-    desc: "A dish doesn't leave the kitchen until it tells a story. Every garnish, every drizzle of ghee, every placement — deliberate.",
+    title: "The Friday Mandi",
+    desc: "Every Friday, the Arabian feast arrives — Kesar-Pista-Badam Mandi, fragrant with saffron, crushed almonds, and pistachios. A weekly ritual the city waits for.",
   },
 ];
 

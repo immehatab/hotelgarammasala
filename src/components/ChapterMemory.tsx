@@ -3,24 +3,24 @@ import { useRef } from "react";
 
 const reviews = [
   {
-    text: "The biryani here is a poem written in rice and fire. Every grain remembers the spice it was born with.",
-    author: "A guest from Mumbai",
-    context: "After their third visit",
+    text: "Finger licking delicious. The flavors here are unmatched — every dish is a celebration on a plate.",
+    author: "Ganj Golai Regular",
+    context: "Loyal customer",
   },
   {
-    text: "We drove 80 kilometers just to eat here. We'd drive 800. The tandoori chicken alone justifies the trip.",
-    author: "Family from Osmanabad",
-    context: "Weekend pilgrimage",
+    text: "Fresh food, good quality. You can taste the difference in every bite. This is what real cooking feels like.",
+    author: "Mulla Chandsab",
+    context: "Verified review",
   },
   {
-    text: "I've eaten at restaurants across Maharashtra. Garam Masala in Latur is, without exaggeration, the best Mughlai I've found outside of Lucknow.",
-    author: "A food writer",
-    context: "Review on Restaurant Guru",
+    text: "Mutton biryani unmatched in Latur. I've tried every restaurant in the city — nothing comes close to Garam Masala.",
+    author: "Rajesh Mudikar",
+    context: "Biryani connoisseur",
   },
   {
-    text: "My children grew up here. Birthdays, anniversaries, exam results — every celebration has the taste of their paneer butter masala.",
-    author: "Regular guest since 2010",
-    context: "One of 1,900+ reviewers",
+    text: "My family's go-to for every celebration. Birthdays, anniversaries, exam results — every memory tastes like their butter chicken.",
+    author: "Regular guest",
+    context: "One of 11,200+ orders served",
   },
 ];
 

@@ -13,14 +13,14 @@ type FeastDish = {
 };
 
 const dishes: FeastDish[] = [
-  { name: "Chicken Dum Biryani", price: "₹280", category: "Biryani", desc: "Slow-cooked layers of fragrant basmati and tender chicken, sealed and steamed in the ancient dum tradition.", image: dishBiryani },
-  { name: "Mutton Biryani", price: "₹350", category: "Biryani", desc: "Rich, fall-apart mutton buried in saffron-kissed rice — our most requested dish since 2008.", image: dishBiryani },
-  { name: "Tandoori Chicken", price: "₹320", category: "Tandoor", desc: "Marinated for eight hours, roasted at extreme heat — charred outside, impossibly juicy within.", image: dishTandoori },
-  { name: "Paneer Butter Masala", price: "₹260", category: "Curry", desc: "Velvet tomato cream, fresh paneer cubes, and a whisper of fenugreek — the vegetarian masterpiece.", image: dishPaneer },
-  { name: "Chicken Butter Masala", price: "₹300", category: "Curry", desc: "Our take on the Mughlai classic — richer, smokier, finished with aged butter.", image: dishPaneer },
-  { name: "Dal Makhani", price: "₹200", category: "Curry", desc: "Eighteen hours of slow simmering transforms humble lentils into liquid gold.", image: dishPaneer },
-  { name: "Seekh Kebab", price: "₹280", category: "Tandoor", desc: "Hand-minced, hand-spiced, hand-shaped — cooked over live coals until they sing.", image: dishTandoori },
-  { name: "Veg Biryani", price: "₹220", category: "Biryani", desc: "Garden vegetables and whole spices layered with aromatic rice — proof that biryani transcends meat.", image: dishBiryani },
+  { name: "Chicken Angara", price: "₹320", category: "Tandoor", desc: "Fire-kissed chicken with a smoky char — marinated in fiery spices and roasted in the tandoor until the edges crackle.", image: dishTandoori },
+  { name: "Mutton Seekh Kebab", price: "₹380", category: "Tandoor", desc: "Hand-minced, hand-spiced, hand-shaped on skewers — cooked over live coals until they sing with flavor.", image: dishTandoori },
+  { name: "Chicken Dum Biryani", price: "₹290", category: "Biryani", desc: "Slow-cooked layers of fragrant basmati and tender chicken, sealed with dough and steamed in the ancient dum tradition.", image: dishBiryani },
+  { name: "Mutton Raan Biryani", price: "₹899", category: "Biryani", desc: "A whole leg of mutton, slow-roasted for hours, buried in saffron-kissed rice — the crown jewel of our kitchen.", image: dishBiryani },
+  { name: "Butter Chicken", price: "₹340", category: "Curry", desc: "Our Mughlai classic — rich tomato cream, smoky tandoori chicken, finished with aged butter and fenugreek.", image: dishPaneer },
+  { name: "Mutton Rogan Josh", price: "₹420", category: "Curry", desc: "Kashmiri spices, slow-braised mutton, crimson gravy — a dish that speaks of mountain kitchens and patience.", image: dishPaneer },
+  { name: "Golden Platter", price: "₹1,299", category: "Platter", desc: "A royal spread for four — tandoori starters, biryani, two curries, naan, and dessert. The complete Garam Masala experience.", image: dishBiryani },
+  { name: "Maharaja Platter", price: "₹2,499", category: "Platter", desc: "The ultimate feast for eight — mutton raan, chicken biryani, kebabs, curries, breads, and Kesar-Pista kulfi.", image: dishTandoori },
 ];
 
 const DishReveal = ({ dish, index, isInView }: { dish: FeastDish; index: number; isInView: boolean }) => {
@@ -114,7 +114,7 @@ const ChapterFeast = () => {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="font-body text-xs tracking-[0.2em] uppercase text-muted-foreground mb-16"
         >
-          ₹200 – ₹400 per person · Mughlai · Chinese · Tandoor · Vegetarian
+          ₹200 – ₹2,499 · Mughlai · Tandoor · Biryani · Royal Platters
         </motion.p>
 
         {/* Dish list */}

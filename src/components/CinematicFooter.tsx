@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 
 const CinematicFooter = () => (
   <footer className="relative py-32 md:py-48 border-t border-border/10">
-    {/* Ambient glow */}
     <div
       className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] pointer-events-none"
       style={{ background: "radial-gradient(ellipse, hsla(43,72%,47%,0.03) 0%, transparent 70%)" }}
@@ -27,21 +26,29 @@ const CinematicFooter = () => (
         className="h-px bg-primary/30 mx-auto mb-8"
       />
 
-      <p className="font-body text-xs text-muted-foreground leading-relaxed max-w-sm mx-auto mb-12">
-        Silver Jubilee Road, Khori Galli, Near Big Bazaar
+      <p className="font-body text-xs text-muted-foreground leading-relaxed max-w-sm mx-auto mb-4">
+        Malmatta 2115, Khori Galli, Silver Jubilee Road
         <br />
-        Latur, Maharashtra 413512
+        Near Big Bazaar, Latur, Maharashtra 413512
         <br />
-        <span className="text-primary/40">11:00 AM — 11:00 PM · Every Day</span>
+        <span className="text-primary/40">12:30 PM — 12:00 AM · Every Day</span>
       </p>
 
-      <div className="flex justify-center gap-8 mb-16">
-        <a href="tel:+919999999999" className="font-heading text-[10px] tracking-[0.4em] uppercase text-foreground/30 hover:text-primary transition-colors duration-500">
+      <p className="font-body text-xs text-foreground/25 mb-12">
+        +91 94213 81614 · +91 99230 26700
+      </p>
+
+      <div className="flex flex-wrap justify-center gap-8 mb-16">
+        <a href="tel:+919421381614" className="font-heading text-[10px] tracking-[0.4em] uppercase text-foreground/30 hover:text-primary transition-colors duration-500">
           Call
         </a>
         <span className="text-border">·</span>
-        <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" className="font-heading text-[10px] tracking-[0.4em] uppercase text-foreground/30 hover:text-primary transition-colors duration-500">
+        <a href="https://wa.me/919421381614" target="_blank" rel="noopener noreferrer" className="font-heading text-[10px] tracking-[0.4em] uppercase text-foreground/30 hover:text-primary transition-colors duration-500">
           WhatsApp
+        </a>
+        <span className="text-border">·</span>
+        <a href="https://www.zomato.com/latur/garam-masala" target="_blank" rel="noopener noreferrer" className="font-heading text-[10px] tracking-[0.4em] uppercase text-foreground/30 hover:text-primary transition-colors duration-500">
+          Zomato
         </a>
         <span className="text-border">·</span>
         <a href="https://maps.google.com/?q=Hotel+Garam+Masala+Latur" target="_blank" rel="noopener noreferrer" className="font-heading text-[10px] tracking-[0.4em] uppercase text-foreground/30 hover:text-primary transition-colors duration-500">
