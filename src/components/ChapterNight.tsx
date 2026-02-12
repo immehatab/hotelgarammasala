@@ -21,7 +21,7 @@ const ChapterNight = () => {
       return;
     }
     const text = `🔥 *GARAM MASALA — Table Reservation*\n\n👤 Name: ${form.name}\n📞 Phone: ${form.phone}\n📅 Date: ${form.date}\n🕐 Time: ${form.time}\n👥 Guests: ${form.guests}\n📝 Note: ${form.note || "None"}`;
-    const url = `https://wa.me/919999999999?text=${encodeURIComponent(text)}`;
+    const url = `https://wa.me/919421381614?text=${encodeURIComponent(text)}`;
     window.open(url, "_blank");
     toast.success("Redirecting to WhatsApp for confirmation");
   };
@@ -31,7 +31,6 @@ const ChapterNight = () => {
 
   return (
     <section className="relative py-32 md:py-48" ref={ref}>
-      {/* Deeper dark ambient */}
       <div className="absolute inset-0 bg-gradient-to-b from-void via-background to-void" />
       <div
         className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] rounded-full pointer-events-none"
@@ -67,63 +66,79 @@ const ChapterNight = () => {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="space-y-10"
           >
-            {/* Address */}
             <div>
               <p className="font-heading text-[10px] tracking-[0.4em] uppercase text-primary/30 mb-3">
                 Location
               </p>
               <p className="font-display text-xl md:text-2xl font-light text-foreground/70 leading-relaxed">
-                Silver Jubilee Road, Khori Galli
+                Malmatta 2115, Khori Galli
                 <br />
-                Near Big Bazaar
+                Silver Jubilee Road, Near Big Bazaar
                 <br />
                 Latur, Maharashtra 413512
               </p>
               <p className="font-body text-xs text-foreground/25 mt-3">
-                0.78 km from Latur Railway Station
+                Near Latur Railway Station
               </p>
             </div>
 
-            {/* Hours */}
             <div>
               <p className="font-heading text-[10px] tracking-[0.4em] uppercase text-primary/30 mb-3">
                 Hours
               </p>
               <p className="font-display text-xl md:text-2xl font-light text-foreground/70">
-                11:00 AM — 11:00 PM
+                12:30 PM — 12:00 AM
               </p>
               <p className="font-body text-xs text-foreground/25 mt-2">
-                Every day of the week
+                Every day · 7 days a week
               </p>
             </div>
 
-            {/* Contact buttons */}
-            <div className="flex gap-4">
+            <div>
+              <p className="font-heading text-[10px] tracking-[0.4em] uppercase text-primary/30 mb-3">
+                Contact
+              </p>
+              <p className="font-body text-sm text-foreground/50">
+                +91 94213 81614
+              </p>
+              <p className="font-body text-sm text-foreground/50">
+                +91 99230 26700
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-3">
               <a
-                href="tel:+919999999999"
-                className="flex-1 border border-border/20 py-3.5 text-center font-heading text-[10px] tracking-[0.3em] uppercase text-foreground/40 hover:text-primary hover:border-primary/30 transition-all duration-500"
+                href="tel:+919421381614"
+                className="flex-1 min-w-[80px] border border-border/20 py-3.5 text-center font-heading text-[10px] tracking-[0.3em] uppercase text-foreground/40 hover:text-primary hover:border-primary/30 transition-all duration-500"
               >
                 Call
               </a>
               <a
-                href="https://wa.me/919999999999"
+                href="https://wa.me/919421381614"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 border border-border/20 py-3.5 text-center font-heading text-[10px] tracking-[0.3em] uppercase text-foreground/40 hover:text-primary hover:border-primary/30 transition-all duration-500"
+                className="flex-1 min-w-[80px] border border-border/20 py-3.5 text-center font-heading text-[10px] tracking-[0.3em] uppercase text-foreground/40 hover:text-primary hover:border-primary/30 transition-all duration-500"
               >
                 WhatsApp
+              </a>
+              <a
+                href="https://www.zomato.com/latur/garam-masala"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-1 min-w-[80px] border border-border/20 py-3.5 text-center font-heading text-[10px] tracking-[0.3em] uppercase text-foreground/40 hover:text-primary hover:border-primary/30 transition-all duration-500"
+              >
+                Zomato
               </a>
               <a
                 href="https://maps.google.com/?q=Hotel+Garam+Masala+Latur"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 border border-border/20 py-3.5 text-center font-heading text-[10px] tracking-[0.3em] uppercase text-foreground/40 hover:text-primary hover:border-primary/30 transition-all duration-500"
+                className="flex-1 min-w-[80px] border border-border/20 py-3.5 text-center font-heading text-[10px] tracking-[0.3em] uppercase text-foreground/40 hover:text-primary hover:border-primary/30 transition-all duration-500"
               >
                 Map
               </a>
             </div>
 
-            {/* Map */}
             <div className="aspect-[4/3] overflow-hidden border border-border/10">
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3785.2!2d76.5567!3d18.3968!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcf83728adef39b%3A0x41e04b11aeb7e6e2!2sLatur%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000"
