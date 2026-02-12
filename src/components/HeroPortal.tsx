@@ -68,7 +68,7 @@ const HeroPortal = () => {
             className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4"
           >
             <a
-              href="https://www.zomato.com/latur/garam-masala-khori-galli/order"
+              href="https://www.zomato.com/latur/restaurants?q=garam+masala"
               target="_blank"
               rel="noopener noreferrer"
               className="border border-primary/40 bg-primary/5 px-8 py-3.5 font-heading text-[10px] tracking-[0.4em] uppercase text-primary hover:bg-primary/15 hover:border-primary/60 transition-all duration-500 glow-gold"
@@ -76,7 +76,7 @@ const HeroPortal = () => {
               Order on Zomato
             </a>
             <a
-              href="https://www.swiggy.com/city/latur/garam-masala"
+              href="https://www.swiggy.com/city/latur/order-online"
               target="_blank"
               rel="noopener noreferrer"
               className="border border-border/30 px-8 py-3.5 font-heading text-[10px] tracking-[0.4em] uppercase text-foreground/40 hover:text-primary hover:border-primary/30 transition-all duration-500"
