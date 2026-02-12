@@ -123,6 +123,31 @@ const ChapterFeast = () => {
             <DishReveal key={dish.name} dish={dish} index={i} isInView={isInView} />
           ))}
         </div>
+
+        {/* Order CTAs */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.8, delay: 1.2 }}
+          className="mt-16 flex flex-col sm:flex-row items-center justify-center gap-4"
+        >
+          <a
+            href="https://www.zomato.com/latur/garam-masala-khori-galli/order"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="border border-primary/40 bg-primary/5 px-10 py-4 font-heading text-xs tracking-[0.4em] uppercase text-primary hover:bg-primary/15 hover:border-primary/60 transition-all duration-500 glow-gold"
+          >
+            Order on Zomato
+          </a>
+          <a
+            href="https://www.swiggy.com/city/latur/garam-masala"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="border border-border/30 px-10 py-4 font-heading text-xs tracking-[0.4em] uppercase text-foreground/40 hover:text-primary hover:border-primary/30 transition-all duration-500"
+          >
+            Order on Swiggy
+          </a>
+        </motion.div>
       </div>
     </section>
   );
