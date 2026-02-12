@@ -122,7 +122,7 @@ const ChapterNight = () => {
                 WhatsApp
               </a>
               <a
-                href="https://www.zomato.com/latur/restaurants?q=garam+masala"
+                href="https://www.zomato.com/latur/hotel-garam-masala-1-latur-locality/order"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 min-w-[80px] border border-border/20 py-3.5 text-center font-heading text-[10px] tracking-[0.3em] uppercase text-foreground/40 hover:text-primary hover:border-primary/30 transition-all duration-500"

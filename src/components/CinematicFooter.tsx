@@ -47,7 +47,7 @@ const CinematicFooter = () => (
           WhatsApp
         </a>
         <span className="text-border">·</span>
-        <a href="https://www.zomato.com/latur/restaurants?q=garam+masala" target="_blank" rel="noopener noreferrer" className="font-heading text-[10px] tracking-[0.4em] uppercase text-foreground/30 hover:text-primary transition-colors duration-500">
+        <a href="https://www.zomato.com/latur/hotel-garam-masala-1-latur-locality/order" target="_blank" rel="noopener noreferrer" className="font-heading text-[10px] tracking-[0.4em] uppercase text-foreground/30 hover:text-primary transition-colors duration-500">
           Zomato
         </a>
         <span className="text-border">·</span>

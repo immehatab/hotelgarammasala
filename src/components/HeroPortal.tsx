@@ -68,7 +68,7 @@ const HeroPortal = () => {
             className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4"
           >
             <a
-              href="https://www.zomato.com/latur/restaurants?q=garam+masala"
+              href="https://www.zomato.com/latur/hotel-garam-masala-1-latur-locality/order"
               target="_blank"
               rel="noopener noreferrer"
               className="border border-primary/40 bg-primary/5 px-8 py-3.5 font-heading text-[10px] tracking-[0.4em] uppercase text-primary hover:bg-primary/15 hover:border-primary/60 transition-all duration-500 glow-gold"
