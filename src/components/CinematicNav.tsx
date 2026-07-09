@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import ThemeToggle from "./ThemeToggle";
 
 const navItems = [
   { label: "The Fire", chapter: 1 },
@@ -55,27 +54,24 @@ const CinematicNav = () => {
             GM
           </motion.a>
 
-          <div className="flex items-center gap-5">
-            <ThemeToggle />
-            <button
-              onClick={() => setOpen(!open)}
-              className="flex flex-col gap-1.5 items-end group"
-              aria-label="Toggle menu"
-            >
-              <motion.span
-                animate={open ? { rotate: 45, y: 6, width: 24 } : { rotate: 0, y: 0, width: 24 }}
-                className="block h-px bg-primary/60 group-hover:bg-primary transition-colors"
-              />
-              <motion.span
-                animate={open ? { opacity: 0 } : { opacity: 1 }}
-                className="block h-px w-4 bg-primary/40"
-              />
-              <motion.span
-                animate={open ? { rotate: -45, y: -6, width: 24 } : { rotate: 0, y: 0, width: 16 }}
-                className="block h-px bg-primary/60 group-hover:bg-primary transition-colors"
-              />
-            </button>
-          </div>
+          <button
+            onClick={() => setOpen(!open)}
+            className="flex flex-col gap-1.5 items-end group"
+            aria-label="Toggle menu"
+          >
+            <motion.span
+              animate={open ? { rotate: 45, y: 6, width: 24 } : { rotate: 0, y: 0, width: 24 }}
+              className="block h-px bg-primary/60 group-hover:bg-primary transition-colors"
+            />
+            <motion.span
+              animate={open ? { opacity: 0 } : { opacity: 1 }}
+              className="block h-px w-4 bg-primary/40"
+            />
+            <motion.span
+              animate={open ? { rotate: -45, y: -6, width: 24 } : { rotate: 0, y: 0, width: 16 }}
+              className="block h-px bg-primary/60 group-hover:bg-primary transition-colors"
+            />
+          </button>
         </div>
       </motion.div>
 
