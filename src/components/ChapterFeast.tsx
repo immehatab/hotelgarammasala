@@ -140,7 +140,7 @@ const ChapterFeast = () => {
             Order on Zomato
           </a>
           <a
-            href="https://www.swiggy.com/city/latur/order-online"
+            href="https://www.swiggy.com/city/latur/hotel-garam-masala-khori-galli-khori-galii-rest666372"
             target="_blank"
             rel="noopener noreferrer"
             className="border border-border/30 px-10 py-4 font-heading text-xs tracking-[0.4em] uppercase text-foreground/40 hover:text-primary hover:border-primary/30 transition-all duration-500"
